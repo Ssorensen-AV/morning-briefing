@@ -25,7 +25,8 @@
     "https://lexfridman.com/greg-lukianoff-transcript",
     "https://lexfridman.com/mark-zuckerberg-3-transcript",
     "https://lexfridman.com/jared-kushner-transcript",
-    "https://lexfridman.com/elon-musk-4-transcript"
+    "https://lexfridman.com/elon-musk-4-transcript",
+    "https://lexfridman.com/john-mearsheimer-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -51,7 +52,8 @@
     "0892e3d76c8e4e1591f9b2c695106589",
     "559d8432a44217b12157efdf50b3485f",
     "8f5833ea04c81885fc1c4cf10e6a4a18",
-    "1c93f39fb8953d06e7049fc015271a67"
+    "1c93f39fb8953d06e7049fc015271a67",
+    "47835eb18a0c70fa1eaf5690e186fb9c"
   ],
   "history": [
     {
@@ -263,6 +265,15 @@
       },
       "lex": "#400 \u2013 Elon Musk: War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
       "acquired": "Skype"
+    },
+    {
+      "date": "2026-11-29",
+      "tldr": null,
+      "newsletters": {
+        "lwiai_archive": "LWiAI Podcast #256 - Fable 5.1, Astra Tease, Gemini 3.8 Flash"
+      },
+      "lex": "#401 \u2013 John Mearsheimer: Israel-Palestine, Russia-Ukraine, China, NATO, and WW3",
+      "acquired": "The Facebook IPO"
     }
   ],
   "tldr_last": "2026-11-27",
@@ -297,12 +308,29 @@
         "mode": "archive",
         "used_on": "2026-11-28",
         "stories": []
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra",
+        "title": "LWiAI Podcast #256 - Fable 5.1, Astra Tease, Gemini 3.8 Flash",
+        "date": "2026-09-09",
+        "mode": "archive",
+        "used_on": "2026-11-29",
+        "stories": [
+          "Anthropic launches Claude Fable 5.1",
+          "OpenAI Astra model with critical cyber abilities",
+          "Google Gemini 3.8 Flash"
+        ]
       }
     ],
     "archive_days": [
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
-    "archive_stories": []
+    "archive_stories": [
+      "Anthropic launches Claude Fable 5.1",
+      "OpenAI Astra model with critical cyber abilities",
+      "Google Gemini 3.8 Flash"
+    ]
   }
 }
