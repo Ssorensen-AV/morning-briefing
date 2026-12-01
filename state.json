@@ -27,7 +27,8 @@
     "https://lexfridman.com/jared-kushner-transcript",
     "https://lexfridman.com/elon-musk-4-transcript",
     "https://lexfridman.com/john-mearsheimer-transcript",
-    "https://lexfridman.com/michael-malice-7-transcript"
+    "https://lexfridman.com/michael-malice-7-transcript",
+    "https://lexfridman.com/lisa-randall-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -55,7 +56,8 @@
     "8f5833ea04c81885fc1c4cf10e6a4a18",
     "1c93f39fb8953d06e7049fc015271a67",
     "47835eb18a0c70fa1eaf5690e186fb9c",
-    "1258283aa330be78a9f27907377a499e"
+    "1258283aa330be78a9f27907377a499e",
+    "48489fc999f2bed317b70af394ab81aa"
   ],
   "history": [
     {
@@ -285,9 +287,19 @@
       },
       "lex": "#402 \u2013 Michael Malice: Thanksgiving Pirate Special",
       "acquired": "Marvel"
+    },
+    {
+      "date": "2026-12-01",
+      "tldr": "2026-11-30",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Anthropic and OpenAI want AI speed limits",
+        "lwiai_weekly": "Last Week in AI #349 - Jensen\u2019s Back, AI solves Maths, Market Swings"
+      },
+      "lex": "#403 \u2013 Lisa Randall: Dark Matter, Theoretical Physics, and Extinction Events",
+      "acquired": "Special: A Conversation with Microsoft's Head of Strategic Investments Brian Schultz"
     }
   ],
-  "tldr_last": "2026-11-27",
+  "tldr_last": "2026-11-30",
   "newsletters": {
     "used": [
       {
@@ -331,6 +343,13 @@
           "OpenAI Astra model with critical cyber abilities",
           "Google Gemini 3.8 Flash"
         ]
+      },
+      {
+        "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+        "title": "Last Week in AI #349 - Jensen\u2019s Back, AI solves Maths, Market Swings",
+        "date": "2026-12-01",
+        "mode": "weekly_roundup",
+        "used_on": "2026-12-01"
       }
     ],
     "archive_days": [
