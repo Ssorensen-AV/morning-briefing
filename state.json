@@ -28,7 +28,8 @@
     "https://lexfridman.com/elon-musk-4-transcript",
     "https://lexfridman.com/john-mearsheimer-transcript",
     "https://lexfridman.com/michael-malice-7-transcript",
-    "https://lexfridman.com/lisa-randall-transcript"
+    "https://lexfridman.com/lisa-randall-transcript",
+    "https://lexfridman.com/daniel-kokotajlo-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -57,7 +58,8 @@
     "1c93f39fb8953d06e7049fc015271a67",
     "47835eb18a0c70fa1eaf5690e186fb9c",
     "1258283aa330be78a9f27907377a499e",
-    "48489fc999f2bed317b70af394ab81aa"
+    "48489fc999f2bed317b70af394ab81aa",
+    "ce0f631b88279373f58d2e4da4c63130"
   ],
   "history": [
     {
@@ -297,9 +299,18 @@
       },
       "lex": "#403 \u2013 Lisa Randall: Dark Matter, Theoretical Physics, and Extinction Events",
       "acquired": "Special: A Conversation with Microsoft's Head of Strategic Investments Brian Schultz"
+    },
+    {
+      "date": "2026-12-02",
+      "tldr": "2026-12-01",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a How Google turned cells into sentences"
+      },
+      "lex": "#506 \u2013 Threat of Superintelligent AI and the Future of Human Civilization",
+      "acquired": "The Amazon IPO with original Amazon Board Member Tom Alberg"
     }
   ],
-  "tldr_last": "2026-11-30",
+  "tldr_last": "2026-12-01",
   "newsletters": {
     "used": [
       {
