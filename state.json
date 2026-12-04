@@ -30,7 +30,8 @@
     "https://lexfridman.com/michael-malice-7-transcript",
     "https://lexfridman.com/lisa-randall-transcript",
     "https://lexfridman.com/daniel-kokotajlo-transcript",
-    "https://lexfridman.com/lee-cronin-3-transcript"
+    "https://lexfridman.com/lee-cronin-3-transcript",
+    "https://lexfridman.com/jeff-bezos-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -61,7 +62,8 @@
     "1258283aa330be78a9f27907377a499e",
     "48489fc999f2bed317b70af394ab81aa",
     "ce0f631b88279373f58d2e4da4c63130",
-    "07ab28f3ad805b7c3da7f73d54ee6ff6"
+    "07ab28f3ad805b7c3da7f73d54ee6ff6",
+    "9f9fae79191f018c9b046e80aa5c8f08"
   ],
   "history": [
     {
@@ -319,9 +321,18 @@
       },
       "lex": "#404 \u2013 Lee Cronin: Controversial Nature Paper on Evolution of Life and Universe",
       "acquired": "Special: 2016 Review and 2017 Predictions"
+    },
+    {
+      "date": "2026-12-04",
+      "tldr": "2026-12-03",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Is your phone ready for med AI?"
+      },
+      "lex": "#405 \u2013 Jeff Bezos: Amazon and Blue Origin",
+      "acquired": "P.A. Semi + AuthenTec"
     }
   ],
-  "tldr_last": "2026-12-02",
+  "tldr_last": "2026-12-03",
   "newsletters": {
     "used": [
       {
