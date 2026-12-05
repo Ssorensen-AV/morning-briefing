@@ -31,7 +31,8 @@
     "https://lexfridman.com/lisa-randall-transcript",
     "https://lexfridman.com/daniel-kokotajlo-transcript",
     "https://lexfridman.com/lee-cronin-3-transcript",
-    "https://lexfridman.com/jeff-bezos-transcript"
+    "https://lexfridman.com/jeff-bezos-transcript",
+    "https://lexfridman.com/teddy-atlas-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -63,7 +64,8 @@
     "48489fc999f2bed317b70af394ab81aa",
     "ce0f631b88279373f58d2e4da4c63130",
     "07ab28f3ad805b7c3da7f73d54ee6ff6",
-    "9f9fae79191f018c9b046e80aa5c8f08"
+    "9f9fae79191f018c9b046e80aa5c8f08",
+    "8a8864e11e522d3a575e983edf8514e9"
   ],
   "history": [
     {
@@ -330,9 +332,19 @@
       },
       "lex": "#405 \u2013 Jeff Bezos: Amazon and Blue Origin",
       "acquired": "P.A. Semi + AuthenTec"
+    },
+    {
+      "date": "2026-12-05",
+      "tldr": "2026-12-04",
+      "newsletters": {
+        "neuron": "Are you the person who shows everyone what AI can actually do?",
+        "lwiai_archive": "LWiAI Podcast #255 - Gemini 3.7, Jalape\u00f1o, Qwen 3.8, Drones"
+      },
+      "lex": "#406 \u2013 Teddy Atlas: Mike Tyson, Cus D\u2019Amato, Boxing, Loyalty, Fear & Greatness",
+      "acquired": "The Uber - Didi Chuxing Merger with Brad Stone, author of The Upstarts & The Everything Store"
     }
   ],
-  "tldr_last": "2026-12-03",
+  "tldr_last": "2026-12-04",
   "newsletters": {
     "used": [
       {
@@ -383,12 +395,21 @@
         "date": "2026-12-01",
         "mode": "weekly_roundup",
         "used_on": "2026-12-01"
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno",
+        "title": "LWiAI Podcast #255 - Gemini 3.7, Jalape\u00f1o, Qwen 3.8, Drones",
+        "date": "2026-08-31",
+        "mode": "archive",
+        "used_on": "2026-12-05",
+        "stories": []
       }
     ],
     "archive_days": [
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-05"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
