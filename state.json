@@ -32,7 +32,8 @@
     "https://lexfridman.com/daniel-kokotajlo-transcript",
     "https://lexfridman.com/lee-cronin-3-transcript",
     "https://lexfridman.com/jeff-bezos-transcript",
-    "https://lexfridman.com/teddy-atlas-transcript"
+    "https://lexfridman.com/teddy-atlas-transcript",
+    "https://lexfridman.com/guillaume-verdon-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -65,7 +66,8 @@
     "ce0f631b88279373f58d2e4da4c63130",
     "07ab28f3ad805b7c3da7f73d54ee6ff6",
     "9f9fae79191f018c9b046e80aa5c8f08",
-    "8a8864e11e522d3a575e983edf8514e9"
+    "8a8864e11e522d3a575e983edf8514e9",
+    "dddc14e15f5ec36c881d8c4f8dea253f"
   ],
   "history": [
     {
@@ -342,6 +344,15 @@
       },
       "lex": "#406 \u2013 Teddy Atlas: Mike Tyson, Cus D\u2019Amato, Boxing, Loyalty, Fear & Greatness",
       "acquired": "The Uber - Didi Chuxing Merger with Brad Stone, author of The Upstarts & The Everything Store"
+    },
+    {
+      "date": "2026-12-06",
+      "tldr": null,
+      "newsletters": {
+        "lwiai_archive": "LWiAI Podcast #253 - Opus 5, Gemini 3.6, Kimi K3, Hugging Face Hack"
+      },
+      "lex": "#407 \u2013 Guillaume Verdon: Beff Jezos, E/acc Movement, Physics, Computation & AGI",
+      "acquired": "The Snap Inc. IPO"
     }
   ],
   "tldr_last": "2026-12-04",
@@ -403,13 +414,22 @@
         "mode": "archive",
         "used_on": "2026-12-05",
         "stories": []
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-253-opus-5-gemini-36",
+        "title": "LWiAI Podcast #253 - Opus 5, Gemini 3.6, Kimi K3, Hugging Face Hack",
+        "date": "2026-08-03",
+        "mode": "archive",
+        "used_on": "2026-12-06",
+        "stories": []
       }
     ],
     "archive_days": [
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
