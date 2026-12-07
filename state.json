@@ -33,7 +33,8 @@
     "https://lexfridman.com/lee-cronin-3-transcript",
     "https://lexfridman.com/jeff-bezos-transcript",
     "https://lexfridman.com/teddy-atlas-transcript",
-    "https://lexfridman.com/guillaume-verdon-transcript"
+    "https://lexfridman.com/guillaume-verdon-transcript",
+    "https://lexfridman.com/tal-wilkenfeld-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -67,7 +68,8 @@
     "07ab28f3ad805b7c3da7f73d54ee6ff6",
     "9f9fae79191f018c9b046e80aa5c8f08",
     "8a8864e11e522d3a575e983edf8514e9",
-    "dddc14e15f5ec36c881d8c4f8dea253f"
+    "dddc14e15f5ec36c881d8c4f8dea253f",
+    "fd0f4766b1d58a916974432c83e006ed"
   ],
   "history": [
     {
@@ -353,6 +355,15 @@
       },
       "lex": "#407 \u2013 Guillaume Verdon: Beff Jezos, E/acc Movement, Physics, Computation & AGI",
       "acquired": "The Snap Inc. IPO"
+    },
+    {
+      "date": "2026-12-07",
+      "tldr": null,
+      "newsletters": {
+        "neuron": "\ud83d\ude3a How Google's AI could check your work"
+      },
+      "lex": "#408 \u2013 Tal Wilkenfeld: Music, Guitar, Bass, Jeff Beck, Prince, and Leonard Cohen",
+      "acquired": "Overture (with the Internet History Podcast!)"
     }
   ],
   "tldr_last": "2026-12-04",
