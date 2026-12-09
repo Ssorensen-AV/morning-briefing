@@ -35,7 +35,8 @@
     "https://lexfridman.com/teddy-atlas-transcript",
     "https://lexfridman.com/guillaume-verdon-transcript",
     "https://lexfridman.com/tal-wilkenfeld-transcript",
-    "https://lexfridman.com/matthew-cox-transcript"
+    "https://lexfridman.com/matthew-cox-transcript",
+    "https://lexfridman.com/ben-shapiro-destiny-debate-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -71,7 +72,8 @@
     "8a8864e11e522d3a575e983edf8514e9",
     "dddc14e15f5ec36c881d8c4f8dea253f",
     "fd0f4766b1d58a916974432c83e006ed",
-    "1c82fdabf576907bdb180a3a9c76cb2b"
+    "1c82fdabf576907bdb180a3a9c76cb2b",
+    "e09d7e108acd1da5b24960bd1bc9c0da"
   ],
   "history": [
     {
@@ -375,9 +377,18 @@
       },
       "lex": "#409 \u2013 Matthew Cox: FBI Most Wanted Con Man \u2013 $55 Million in Bank Fraud",
       "acquired": "The Starbucks IPO with Dan Levitan"
+    },
+    {
+      "date": "2026-12-09",
+      "tldr": "2026-12-08",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Claude gets a code-breaking ban"
+      },
+      "lex": "#410 \u2013 Ben Shapiro vs Destiny Debate: Politics, Jan 6, Israel, Ukraine & Wokeism",
+      "acquired": "Oculus"
     }
   ],
-  "tldr_last": "2026-12-07",
+  "tldr_last": "2026-12-08",
   "newsletters": {
     "used": [
       {
