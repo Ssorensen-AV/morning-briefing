@@ -37,7 +37,8 @@
     "https://lexfridman.com/tal-wilkenfeld-transcript",
     "https://lexfridman.com/matthew-cox-transcript",
     "https://lexfridman.com/ben-shapiro-destiny-debate-transcript",
-    "https://lexfridman.com/omar-suleiman-2-transcript"
+    "https://lexfridman.com/omar-suleiman-2-transcript",
+    "https://lexfridman.com/marc-raibert-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -75,7 +76,8 @@
     "fd0f4766b1d58a916974432c83e006ed",
     "1c82fdabf576907bdb180a3a9c76cb2b",
     "e09d7e108acd1da5b24960bd1bc9c0da",
-    "363897dbca765a8a322ebec4e942d117"
+    "363897dbca765a8a322ebec4e942d117",
+    "c9e049094f6acfdcda0758567b3562f2"
   ],
   "history": [
     {
@@ -397,9 +399,18 @@
       },
       "lex": "#411 \u2013 Omar Suleiman: Palestine, Gaza, Oct 7, Israel, Resistance, Faith & Islam",
       "acquired": "The LA Clippers"
+    },
+    {
+      "date": "2026-12-11",
+      "tldr": "2026-12-10",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Three AI medical wins you missed"
+      },
+      "lex": "#412 \u2013 Marc Raibert: Boston Dynamics and the Future of Robotics",
+      "acquired": "BAMTech, Disney and \"the Biggest Media Company You've Never Heard Of\u201d"
     }
   ],
-  "tldr_last": "2026-12-09",
+  "tldr_last": "2026-12-10",
   "newsletters": {
     "used": [
       {
