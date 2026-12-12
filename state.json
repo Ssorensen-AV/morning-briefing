@@ -38,7 +38,8 @@
     "https://lexfridman.com/matthew-cox-transcript",
     "https://lexfridman.com/ben-shapiro-destiny-debate-transcript",
     "https://lexfridman.com/omar-suleiman-2-transcript",
-    "https://lexfridman.com/marc-raibert-transcript"
+    "https://lexfridman.com/marc-raibert-transcript",
+    "https://lexfridman.com/bill-ackman-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -77,7 +78,8 @@
     "1c82fdabf576907bdb180a3a9c76cb2b",
     "e09d7e108acd1da5b24960bd1bc9c0da",
     "363897dbca765a8a322ebec4e942d117",
-    "c9e049094f6acfdcda0758567b3562f2"
+    "c9e049094f6acfdcda0758567b3562f2",
+    "228041908b7dc87ea04acd97689e86f7"
   ],
   "history": [
     {
@@ -408,9 +410,19 @@
       },
       "lex": "#412 \u2013 Marc Raibert: Boston Dynamics and the Future of Robotics",
       "acquired": "BAMTech, Disney and \"the Biggest Media Company You've Never Heard Of\u201d"
+    },
+    {
+      "date": "2026-12-12",
+      "tldr": "2026-12-11",
+      "newsletters": {
+        "neuron": "Build an internal support desk with AI",
+        "lwiai_archive": "LWiAI Podcast #252 - GPT 5.6, Grok 4.5, Nemotron-Labs-Diffusion, AI 2040"
+      },
+      "lex": "#413 \u2013 Bill Ackman: Investing, Financial Battles, Harvard, DEI, X & Free Speech",
+      "acquired": "SoundJam (iTunes)"
     }
   ],
-  "tldr_last": "2026-12-10",
+  "tldr_last": "2026-12-11",
   "newsletters": {
     "used": [
       {
@@ -477,6 +489,18 @@
         "mode": "archive",
         "used_on": "2026-12-06",
         "stories": []
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-252-gpt-56-grok-45",
+        "title": "LWiAI Podcast #252 - GPT 5.6, Grok 4.5, Nemotron-Labs-Diffusion, AI 2040",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-12",
+        "stories": [
+          "OpenAI rolls out GPT-5.6 and announces ChatGPT Work",
+          "SpaceXAI Grok 4.5 undercuts Anthropic and OpenAI on coding agent pricing",
+          "Chinese AI models gain ground with U.S. companies as costs surge"
+        ]
       }
     ],
     "archive_days": [
@@ -484,12 +508,16 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-12"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
       "OpenAI Astra model with critical cyber abilities",
-      "Google Gemini 3.8 Flash"
+      "Google Gemini 3.8 Flash",
+      "OpenAI rolls out GPT-5.6 and announces ChatGPT Work",
+      "SpaceXAI Grok 4.5 undercuts Anthropic and OpenAI on coding agent pricing",
+      "Chinese AI models gain ground with U.S. companies as costs surge"
     ]
   }
 }
