@@ -39,7 +39,8 @@
     "https://lexfridman.com/ben-shapiro-destiny-debate-transcript",
     "https://lexfridman.com/omar-suleiman-2-transcript",
     "https://lexfridman.com/marc-raibert-transcript",
-    "https://lexfridman.com/bill-ackman-transcript"
+    "https://lexfridman.com/bill-ackman-transcript",
+    "https://lexfridman.com/tucker-carlson-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -79,7 +80,8 @@
     "e09d7e108acd1da5b24960bd1bc9c0da",
     "363897dbca765a8a322ebec4e942d117",
     "c9e049094f6acfdcda0758567b3562f2",
-    "228041908b7dc87ea04acd97689e86f7"
+    "228041908b7dc87ea04acd97689e86f7",
+    "6110817b7a307f71e006c185957e748d"
   ],
   "history": [
     {
@@ -420,6 +422,15 @@
       },
       "lex": "#413 \u2013 Bill Ackman: Investing, Financial Battles, Harvard, DEI, X & Free Speech",
       "acquired": "SoundJam (iTunes)"
+    },
+    {
+      "date": "2026-12-13",
+      "tldr": null,
+      "newsletters": {
+        "lwiai_archive": "Last Week in AI #251 - Mythos Back, Sonnet 5, Etched, LongCat"
+      },
+      "lex": "#414 \u2013 Tucker Carlson: Putin, Navalny, Trump, CIA, NSA, War, Politics & Freedom",
+      "acquired": "Whole Foods Market"
     }
   ],
   "tldr_last": "2026-12-11",
@@ -501,6 +512,18 @@
           "SpaceXAI Grok 4.5 undercuts Anthropic and OpenAI on coding agent pricing",
           "Chinese AI models gain ground with U.S. companies as costs surge"
         ]
+      },
+      {
+        "url": "https://lastweekin.ai/p/last-week-in-ai-251-mythos-back-sonnet",
+        "title": "Last Week in AI #251 - Mythos Back, Sonnet 5, Etched, LongCat",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-13",
+        "stories": [
+          "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+          "Etched pulls 400+ engineers to build a new inference cluster",
+          "Google NotebookLM summarizes research as TikTok-style video"
+        ]
       }
     ],
     "archive_days": [
@@ -509,7 +532,8 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
@@ -517,7 +541,10 @@
       "Google Gemini 3.8 Flash",
       "OpenAI rolls out GPT-5.6 and announces ChatGPT Work",
       "SpaceXAI Grok 4.5 undercuts Anthropic and OpenAI on coding agent pricing",
-      "Chinese AI models gain ground with U.S. companies as costs surge"
+      "Chinese AI models gain ground with U.S. companies as costs surge",
+      "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+      "Etched pulls 400+ engineers to build a new inference cluster",
+      "Google NotebookLM summarizes research as TikTok-style video"
     ]
   }
 }
