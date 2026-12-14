@@ -40,7 +40,8 @@
     "https://lexfridman.com/omar-suleiman-2-transcript",
     "https://lexfridman.com/marc-raibert-transcript",
     "https://lexfridman.com/bill-ackman-transcript",
-    "https://lexfridman.com/tucker-carlson-transcript"
+    "https://lexfridman.com/tucker-carlson-transcript",
+    "https://lexfridman.com/serhii-plokhy-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -81,7 +82,8 @@
     "363897dbca765a8a322ebec4e942d117",
     "c9e049094f6acfdcda0758567b3562f2",
     "228041908b7dc87ea04acd97689e86f7",
-    "6110817b7a307f71e006c185957e748d"
+    "6110817b7a307f71e006c185957e748d",
+    "47b59f963dbd24d97ae0c221dd06dbbf"
   ],
   "history": [
     {
@@ -431,6 +433,15 @@
       },
       "lex": "#414 \u2013 Tucker Carlson: Putin, Navalny, Trump, CIA, NSA, War, Politics & Freedom",
       "acquired": "Whole Foods Market"
+    },
+    {
+      "date": "2026-12-14",
+      "tldr": null,
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Claude's top ask is safer AI"
+      },
+      "lex": "#415 \u2013 Serhii Plokhy: History of Ukraine, Russia, Soviet Union, KGB, Nazis & War",
+      "acquired": "Activision Blizzard"
     }
   ],
   "tldr_last": "2026-12-11",
