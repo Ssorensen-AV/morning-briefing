@@ -41,7 +41,8 @@
     "https://lexfridman.com/marc-raibert-transcript",
     "https://lexfridman.com/bill-ackman-transcript",
     "https://lexfridman.com/tucker-carlson-transcript",
-    "https://lexfridman.com/serhii-plokhy-transcript"
+    "https://lexfridman.com/serhii-plokhy-transcript",
+    "https://lexfridman.com/yann-lecun-3-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -83,7 +84,8 @@
     "c9e049094f6acfdcda0758567b3562f2",
     "228041908b7dc87ea04acd97689e86f7",
     "6110817b7a307f71e006c185957e748d",
-    "47b59f963dbd24d97ae0c221dd06dbbf"
+    "47b59f963dbd24d97ae0c221dd06dbbf",
+    "1e7c62859076f3599addc29c4b8a556a"
   ],
   "history": [
     {
@@ -442,9 +444,18 @@
       },
       "lex": "#415 \u2013 Serhii Plokhy: History of Ukraine, Russia, Soviet Union, KGB, Nazis & War",
       "acquired": "Activision Blizzard"
+    },
+    {
+      "date": "2026-12-15",
+      "tldr": "2026-12-14",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a OpenAI's new Skydive runs your Mac"
+      },
+      "lex": "#416 \u2013 Yann Lecun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI",
+      "acquired": "Booking.com with Jetsetter & Room 77 CEO Drew Patterson"
     }
   ],
-  "tldr_last": "2026-12-11",
+  "tldr_last": "2026-12-14",
   "newsletters": {
     "used": [
       {
