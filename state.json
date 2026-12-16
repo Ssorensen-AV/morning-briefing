@@ -42,7 +42,8 @@
     "https://lexfridman.com/bill-ackman-transcript",
     "https://lexfridman.com/tucker-carlson-transcript",
     "https://lexfridman.com/serhii-plokhy-transcript",
-    "https://lexfridman.com/yann-lecun-3-transcript"
+    "https://lexfridman.com/yann-lecun-3-transcript",
+    "https://lexfridman.com/kimbal-musk-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -85,7 +86,8 @@
     "228041908b7dc87ea04acd97689e86f7",
     "6110817b7a307f71e006c185957e748d",
     "47b59f963dbd24d97ae0c221dd06dbbf",
-    "1e7c62859076f3599addc29c4b8a556a"
+    "1e7c62859076f3599addc29c4b8a556a",
+    "534543aa021937948e841f1aadad648e"
   ],
   "history": [
     {
@@ -453,9 +455,18 @@
       },
       "lex": "#416 \u2013 Yann Lecun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI",
       "acquired": "Booking.com with Jetsetter & Room 77 CEO Drew Patterson"
+    },
+    {
+      "date": "2026-12-16",
+      "tldr": "2026-12-15",
+      "newsletters": {
+        "neuron": "Anthropic now runs eight AI agents per employee"
+      },
+      "lex": "#417 \u2013 Kimbal Musk: The Art of Cooking, Tesla, SpaceX, Zip2, and Family",
+      "acquired": "Opsware (with Michel Feaster)"
     }
   ],
-  "tldr_last": "2026-12-14",
+  "tldr_last": "2026-12-15",
   "newsletters": {
     "used": [
       {
