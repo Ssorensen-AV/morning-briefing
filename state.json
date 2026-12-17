@@ -43,7 +43,8 @@
     "https://lexfridman.com/tucker-carlson-transcript",
     "https://lexfridman.com/serhii-plokhy-transcript",
     "https://lexfridman.com/yann-lecun-3-transcript",
-    "https://lexfridman.com/kimbal-musk-transcript"
+    "https://lexfridman.com/kimbal-musk-transcript",
+    "https://lexfridman.com/israel-palestine-debate-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -87,7 +88,8 @@
     "6110817b7a307f71e006c185957e748d",
     "47b59f963dbd24d97ae0c221dd06dbbf",
     "1e7c62859076f3599addc29c4b8a556a",
-    "534543aa021937948e841f1aadad648e"
+    "534543aa021937948e841f1aadad648e",
+    "292f038fae4ada71ef78c03a7901fade"
   ],
   "history": [
     {
@@ -464,9 +466,18 @@
       },
       "lex": "#417 \u2013 Kimbal Musk: The Art of Cooking, Tesla, SpaceX, Zip2, and Family",
       "acquired": "Opsware (with Michel Feaster)"
+    },
+    {
+      "date": "2026-12-17",
+      "tldr": "2026-12-16",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Google's Titanium just handed security teams 100+ bugs"
+      },
+      "lex": "#418 \u2013 Israel-Palestine Debate: Finkelstein, Destiny, M. Rabbani & Benny Morris",
+      "acquired": "The Square IPO"
     }
   ],
-  "tldr_last": "2026-12-15",
+  "tldr_last": "2026-12-16",
   "newsletters": {
     "used": [
       {
