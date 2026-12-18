@@ -44,7 +44,8 @@
     "https://lexfridman.com/serhii-plokhy-transcript",
     "https://lexfridman.com/yann-lecun-3-transcript",
     "https://lexfridman.com/kimbal-musk-transcript",
-    "https://lexfridman.com/israel-palestine-debate-transcript"
+    "https://lexfridman.com/israel-palestine-debate-transcript",
+    "https://lexfridman.com/sam-altman-2-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -89,7 +90,8 @@
     "47b59f963dbd24d97ae0c221dd06dbbf",
     "1e7c62859076f3599addc29c4b8a556a",
     "534543aa021937948e841f1aadad648e",
-    "292f038fae4ada71ef78c03a7901fade"
+    "292f038fae4ada71ef78c03a7901fade",
+    "569044e65797645aab2d567103eb86d1"
   ],
   "history": [
     {
@@ -475,9 +477,18 @@
       },
       "lex": "#418 \u2013 Israel-Palestine Debate: Finkelstein, Destiny, M. Rabbani & Benny Morris",
       "acquired": "The Square IPO"
+    },
+    {
+      "date": "2026-12-18",
+      "tldr": "2026-12-17",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Anthropic wants scientists to test Claude\u2019s theories"
+      },
+      "lex": "#419 \u2013 Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
+      "acquired": "AOL and Time Warner (with the Internet History Podcast)"
     }
   ],
-  "tldr_last": "2026-12-16",
+  "tldr_last": "2026-12-17",
   "newsletters": {
     "used": [
       {
