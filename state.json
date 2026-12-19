@@ -45,7 +45,8 @@
     "https://lexfridman.com/yann-lecun-3-transcript",
     "https://lexfridman.com/kimbal-musk-transcript",
     "https://lexfridman.com/israel-palestine-debate-transcript",
-    "https://lexfridman.com/sam-altman-2-transcript"
+    "https://lexfridman.com/sam-altman-2-transcript",
+    "https://lexfridman.com/annie-jacobsen-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -91,7 +92,8 @@
     "1e7c62859076f3599addc29c4b8a556a",
     "534543aa021937948e841f1aadad648e",
     "292f038fae4ada71ef78c03a7901fade",
-    "569044e65797645aab2d567103eb86d1"
+    "569044e65797645aab2d567103eb86d1",
+    "07ecf09f9495b32c42ef13e0bce4b9cd"
   ],
   "history": [
     {
@@ -486,9 +488,18 @@
       },
       "lex": "#419 \u2013 Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
       "acquired": "AOL and Time Warner (with the Internet History Podcast)"
+    },
+    {
+      "date": "2026-12-19",
+      "tldr": "2026-12-18",
+      "newsletters": {
+        "lwiai_archive": "Last Week in AI #250 - Mythos Mess, GPT 5.6-Sol, GLM 5.2"
+      },
+      "lex": "#420 \u2013 Annie Jacobsen: Nuclear War, CIA, KGB, Aliens, Area 51, Roswell & Secrecy",
+      "acquired": "HTC, Google and the Future of Mobile"
     }
   ],
-  "tldr_last": "2026-12-17",
+  "tldr_last": "2026-12-18",
   "newsletters": {
     "used": [
       {
@@ -579,6 +590,18 @@
           "Etched pulls 400+ engineers to build a new inference cluster",
           "Google NotebookLM summarizes research as TikTok-style video"
         ]
+      },
+      {
+        "url": "https://lastweekin.ai/p/last-week-in-ai-250-mythos-mess-gpt",
+        "title": "Last Week in AI #250 - Mythos Mess, GPT 5.6-Sol, GLM 5.2",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-19",
+        "stories": [
+          "OpenAI Launches GPT-5.6 Sol Under First-Ever US Government-Gated AI Rollout",
+          "OpenAI reveals its first AI processor: Jalape\u00f1o",
+          "GLM-5.2: Built for Long-Horizon Tasks"
+        ]
       }
     ],
     "archive_days": [
@@ -588,7 +611,8 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-19"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
@@ -599,7 +623,10 @@
       "Chinese AI models gain ground with U.S. companies as costs surge",
       "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
       "Etched pulls 400+ engineers to build a new inference cluster",
-      "Google NotebookLM summarizes research as TikTok-style video"
+      "Google NotebookLM summarizes research as TikTok-style video",
+      "OpenAI Launches GPT-5.6 Sol Under First-Ever US Government-Gated AI Rollout",
+      "OpenAI reveals its first AI processor: Jalape\u00f1o",
+      "GLM-5.2: Built for Long-Horizon Tasks"
     ]
   }
 }
