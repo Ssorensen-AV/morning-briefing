@@ -46,7 +46,8 @@
     "https://lexfridman.com/kimbal-musk-transcript",
     "https://lexfridman.com/israel-palestine-debate-transcript",
     "https://lexfridman.com/sam-altman-2-transcript",
-    "https://lexfridman.com/annie-jacobsen-transcript"
+    "https://lexfridman.com/annie-jacobsen-transcript",
+    "https://lexfridman.com/dana-white-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -93,7 +94,8 @@
     "534543aa021937948e841f1aadad648e",
     "292f038fae4ada71ef78c03a7901fade",
     "569044e65797645aab2d567103eb86d1",
-    "07ecf09f9495b32c42ef13e0bce4b9cd"
+    "07ecf09f9495b32c42ef13e0bce4b9cd",
+    "ce2d97784d15b96f23bea5b5e67bdaab"
   ],
   "history": [
     {
@@ -497,6 +499,15 @@
       },
       "lex": "#420 \u2013 Annie Jacobsen: Nuclear War, CIA, KGB, Aliens, Area 51, Roswell & Secrecy",
       "acquired": "HTC, Google and the Future of Mobile"
+    },
+    {
+      "date": "2026-12-20",
+      "tldr": null,
+      "newsletters": {
+        "lwiai_archive": "LWiAI Podcast #249 - Fable 5 ban, SpaceX Cursor + IPO, OSS Aplenty"
+      },
+      "lex": "#421 \u2013 Dana White: UFC, Fighting, Khabib, Conor, Tyson, Ali, Rogan, Elon & Zuck",
+      "acquired": "Blue Bottle Coffee"
     }
   ],
   "tldr_last": "2026-12-18",
@@ -602,6 +613,14 @@
           "OpenAI reveals its first AI processor: Jalape\u00f1o",
           "GLM-5.2: Built for Long-Horizon Tasks"
         ]
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-249-fable-5-ban-spacex",
+        "title": "LWiAI Podcast #249 - Fable 5 ban, SpaceX Cursor + IPO, OSS Aplenty",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-20",
+        "stories": []
       }
     ],
     "archive_days": [
@@ -612,7 +631,8 @@
       "2026-12-06",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
