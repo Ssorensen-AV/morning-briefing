@@ -47,7 +47,8 @@
     "https://lexfridman.com/israel-palestine-debate-transcript",
     "https://lexfridman.com/sam-altman-2-transcript",
     "https://lexfridman.com/annie-jacobsen-transcript",
-    "https://lexfridman.com/dana-white-transcript"
+    "https://lexfridman.com/dana-white-transcript",
+    "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -95,7 +96,8 @@
     "292f038fae4ada71ef78c03a7901fade",
     "569044e65797645aab2d567103eb86d1",
     "07ecf09f9495b32c42ef13e0bce4b9cd",
-    "ce2d97784d15b96f23bea5b5e67bdaab"
+    "ce2d97784d15b96f23bea5b5e67bdaab",
+    "9e31c6530f559e3bc5f47367a4bb57f7"
   ],
   "history": [
     {
@@ -508,6 +510,15 @@
       },
       "lex": "#421 \u2013 Dana White: UFC, Fighting, Khabib, Conor, Tyson, Ali, Rogan, Elon & Zuck",
       "acquired": "Blue Bottle Coffee"
+    },
+    {
+      "date": "2026-12-21",
+      "tldr": null,
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Claude Opus will block AI pretraining research"
+      },
+      "lex": "#507 \u2013 Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "acquired": "The Atlassian IPO"
     }
   ],
   "tldr_last": "2026-12-18",
