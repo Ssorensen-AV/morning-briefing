@@ -48,7 +48,8 @@
     "https://lexfridman.com/sam-altman-2-transcript",
     "https://lexfridman.com/annie-jacobsen-transcript",
     "https://lexfridman.com/dana-white-transcript",
-    "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript"
+    "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
+    "https://lexfridman.com/mark-cuban-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -97,7 +98,8 @@
     "569044e65797645aab2d567103eb86d1",
     "07ecf09f9495b32c42ef13e0bce4b9cd",
     "ce2d97784d15b96f23bea5b5e67bdaab",
-    "9e31c6530f559e3bc5f47367a4bb57f7"
+    "9e31c6530f559e3bc5f47367a4bb57f7",
+    "17b282957ae2aface09464d9f27b2080"
   ],
   "history": [
     {
@@ -519,9 +521,18 @@
       },
       "lex": "#507 \u2013 Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
       "acquired": "The Atlassian IPO"
+    },
+    {
+      "date": "2026-12-22",
+      "tldr": "2026-12-21",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Anthropic dropped two new Claude models"
+      },
+      "lex": "#422 \u2013 Mark Cuban: Shark Tank, DEI & Wokeism Debate, Elon Musk, Politics & Drugs",
+      "acquired": "Qualcomm - Broadcom"
     }
   ],
-  "tldr_last": "2026-12-18",
+  "tldr_last": "2026-12-21",
   "newsletters": {
     "used": [
       {
