@@ -49,7 +49,8 @@
     "https://lexfridman.com/annie-jacobsen-transcript",
     "https://lexfridman.com/dana-white-transcript",
     "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
-    "https://lexfridman.com/mark-cuban-transcript"
+    "https://lexfridman.com/mark-cuban-transcript",
+    "https://lexfridman.com/tulsi-gabbard-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -99,7 +100,8 @@
     "07ecf09f9495b32c42ef13e0bce4b9cd",
     "ce2d97784d15b96f23bea5b5e67bdaab",
     "9e31c6530f559e3bc5f47367a4bb57f7",
-    "17b282957ae2aface09464d9f27b2080"
+    "17b282957ae2aface09464d9f27b2080",
+    "949d97c80354b9f25088c71bef4952ec"
   ],
   "history": [
     {
@@ -530,9 +532,18 @@
       },
       "lex": "#422 \u2013 Mark Cuban: Shark Tank, DEI & Wokeism Debate, Elon Musk, Politics & Drugs",
       "acquired": "Qualcomm - Broadcom"
+    },
+    {
+      "date": "2026-12-23",
+      "tldr": "2026-12-22",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a 200 AI agents built a model without training it"
+      },
+      "lex": "#423 \u2013 Tulsi Gabbard: War, Politics, and the Military Industrial Complex",
+      "acquired": "The Stitch Fix IPO"
     }
   ],
-  "tldr_last": "2026-12-21",
+  "tldr_last": "2026-12-22",
   "newsletters": {
     "used": [
       {
