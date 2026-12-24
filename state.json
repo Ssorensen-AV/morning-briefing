@@ -50,7 +50,8 @@
     "https://lexfridman.com/dana-white-transcript",
     "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
     "https://lexfridman.com/mark-cuban-transcript",
-    "https://lexfridman.com/tulsi-gabbard-transcript"
+    "https://lexfridman.com/tulsi-gabbard-transcript",
+    "https://lexfridman.com/bassem-youssef-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -101,7 +102,8 @@
     "ce2d97784d15b96f23bea5b5e67bdaab",
     "9e31c6530f559e3bc5f47367a4bb57f7",
     "17b282957ae2aface09464d9f27b2080",
-    "949d97c80354b9f25088c71bef4952ec"
+    "949d97c80354b9f25088c71bef4952ec",
+    "94203e82153143bb13c33652772ba18c"
   ],
   "history": [
     {
@@ -541,9 +543,18 @@
       },
       "lex": "#423 \u2013 Tulsi Gabbard: War, Politics, and the Military Industrial Complex",
       "acquired": "The Stitch Fix IPO"
+    },
+    {
+      "date": "2026-12-24",
+      "tldr": "2026-12-23",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a Your laptop may match Fable next year"
+      },
+      "lex": "#424 \u2013 Bassem Youssef: Israel-Palestine, Gaza, Hamas, Middle East, Satire & Fame",
+      "acquired": "Apple - Beats"
     }
   ],
-  "tldr_last": "2026-12-22",
+  "tldr_last": "2026-12-23",
   "newsletters": {
     "used": [
       {
