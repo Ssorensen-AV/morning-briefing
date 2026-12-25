@@ -51,7 +51,8 @@
     "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
     "https://lexfridman.com/mark-cuban-transcript",
     "https://lexfridman.com/tulsi-gabbard-transcript",
-    "https://lexfridman.com/bassem-youssef-transcript"
+    "https://lexfridman.com/bassem-youssef-transcript",
+    "https://lexfridman.com/andrew-callaghan-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -103,7 +104,8 @@
     "9e31c6530f559e3bc5f47367a4bb57f7",
     "17b282957ae2aface09464d9f27b2080",
     "949d97c80354b9f25088c71bef4952ec",
-    "94203e82153143bb13c33652772ba18c"
+    "94203e82153143bb13c33652772ba18c",
+    "25461cff3b3df1cafc569f8ff22bf79b"
   ],
   "history": [
     {
@@ -552,9 +554,18 @@
       },
       "lex": "#424 \u2013 Bassem Youssef: Israel-Palestine, Gaza, Hamas, Middle East, Satire & Fame",
       "acquired": "Apple - Beats"
+    },
+    {
+      "date": "2026-12-25",
+      "tldr": "2026-12-24",
+      "newsletters": {
+        "neuron": "Merry Christmas, humans!"
+      },
+      "lex": "#425 \u2013 Andrew Callaghan: Channel 5, Gonzo, QAnon, O-Block, Politics & Alex Jones",
+      "acquired": "2017 Holiday Special"
     }
   ],
-  "tldr_last": "2026-12-23",
+  "tldr_last": "2026-12-24",
   "newsletters": {
     "used": [
       {
