@@ -52,7 +52,8 @@
     "https://lexfridman.com/mark-cuban-transcript",
     "https://lexfridman.com/tulsi-gabbard-transcript",
     "https://lexfridman.com/bassem-youssef-transcript",
-    "https://lexfridman.com/andrew-callaghan-transcript"
+    "https://lexfridman.com/andrew-callaghan-transcript",
+    "https://lexfridman.com/edward-gibson-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -105,7 +106,8 @@
     "17b282957ae2aface09464d9f27b2080",
     "949d97c80354b9f25088c71bef4952ec",
     "94203e82153143bb13c33652772ba18c",
-    "25461cff3b3df1cafc569f8ff22bf79b"
+    "25461cff3b3df1cafc569f8ff22bf79b",
+    "027c18474b83745d260d76641d39f841"
   ],
   "history": [
     {
@@ -563,9 +565,18 @@
       },
       "lex": "#425 \u2013 Andrew Callaghan: Channel 5, Gonzo, QAnon, O-Block, Politics & Alex Jones",
       "acquired": "2017 Holiday Special"
+    },
+    {
+      "date": "2026-12-26",
+      "tldr": "2026-12-25",
+      "newsletters": {
+        "lwiai_archive": "LWiAI Podcast #248 - Opus 4.8, MAI, Anthropic IPO, Minimax-M3"
+      },
+      "lex": "#426 \u2013 Edward Gibson: Human Language, Psycholinguistics, Syntax, Grammar & LLMs",
+      "acquired": "Zappos (with Alfred Lin)"
     }
   ],
-  "tldr_last": "2026-12-24",
+  "tldr_last": "2026-12-25",
   "newsletters": {
     "used": [
       {
@@ -676,6 +687,18 @@
         "mode": "archive",
         "used_on": "2026-12-20",
         "stories": []
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-248-opus-48-mai-anthropic",
+        "title": "LWiAI Podcast #248 - Opus 4.8, MAI, Anthropic IPO, Minimax-M3",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-26",
+        "stories": [
+          "Apple announces Siri AI",
+          "Google Gemma 4 12B runs on a 16GB laptop",
+          "OpenAI confidentially files for IPO"
+        ]
       }
     ],
     "archive_days": [
@@ -687,7 +710,8 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-26"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
@@ -701,7 +725,10 @@
       "Google NotebookLM summarizes research as TikTok-style video",
       "OpenAI Launches GPT-5.6 Sol Under First-Ever US Government-Gated AI Rollout",
       "OpenAI reveals its first AI processor: Jalape\u00f1o",
-      "GLM-5.2: Built for Long-Horizon Tasks"
+      "GLM-5.2: Built for Long-Horizon Tasks",
+      "Apple announces Siri AI",
+      "Google Gemma 4 12B runs on a 16GB laptop",
+      "OpenAI confidentially files for IPO"
     ]
   }
 }
