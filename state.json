@@ -53,7 +53,8 @@
     "https://lexfridman.com/tulsi-gabbard-transcript",
     "https://lexfridman.com/bassem-youssef-transcript",
     "https://lexfridman.com/andrew-callaghan-transcript",
-    "https://lexfridman.com/edward-gibson-transcript"
+    "https://lexfridman.com/edward-gibson-transcript",
+    "https://lexfridman.com/neil-adams-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -107,7 +108,8 @@
     "949d97c80354b9f25088c71bef4952ec",
     "94203e82153143bb13c33652772ba18c",
     "25461cff3b3df1cafc569f8ff22bf79b",
-    "027c18474b83745d260d76641d39f841"
+    "027c18474b83745d260d76641d39f841",
+    "3d6f7518de2acdd8bc11266682f8b0ce"
   ],
   "history": [
     {
@@ -574,6 +576,15 @@
       },
       "lex": "#426 \u2013 Edward Gibson: Human Language, Psycholinguistics, Syntax, Grammar & LLMs",
       "acquired": "Zappos (with Alfred Lin)"
+    },
+    {
+      "date": "2026-12-27",
+      "tldr": null,
+      "newsletters": {
+        "lwiai_archive": "LWiAI Podcast #247 - Opus 4.8, MAI, Anthropic IPO, Minimax-M3"
+      },
+      "lex": "#427 \u2013 Neil Adams: Judo, Olympics, Winning, Losing, and the Champion Mindset",
+      "acquired": "Raising a Seed Round with Against Gravity CEO Nick Fajt"
     }
   ],
   "tldr_last": "2026-12-25",
@@ -699,6 +710,18 @@
           "Google Gemma 4 12B runs on a 16GB laptop",
           "OpenAI confidentially files for IPO"
         ]
+      },
+      {
+        "url": "https://lastweekin.ai/p/lwiai-podcast-247-opus-48-mai-anthropic",
+        "title": "LWiAI Podcast #247 - Opus 4.8, MAI, Anthropic IPO, Minimax-M3",
+        "date": "2026-07-21",
+        "mode": "archive",
+        "used_on": "2026-12-27",
+        "stories": [
+          "Anthropic releases Opus 4.8 with new 'dynamic workflow' tool",
+          "Anthropic Hits $965 Billion Valuation and Files to Go Public",
+          "MiniMax-M3 debuts, eclipsing GPT-5.5 and Gemini 3.1 Pro on key benchmark performance for just 5-10% of the cost"
+        ]
       }
     ],
     "archive_days": [
@@ -711,7 +734,8 @@
       "2026-12-13",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "archive_stories": [
       "Anthropic launches Claude Fable 5.1",
@@ -728,7 +752,10 @@
       "GLM-5.2: Built for Long-Horizon Tasks",
       "Apple announces Siri AI",
       "Google Gemma 4 12B runs on a 16GB laptop",
-      "OpenAI confidentially files for IPO"
+      "OpenAI confidentially files for IPO",
+      "Anthropic releases Opus 4.8 with new 'dynamic workflow' tool",
+      "Anthropic Hits $965 Billion Valuation and Files to Go Public",
+      "MiniMax-M3 debuts, eclipsing GPT-5.5 and Gemini 3.1 Pro on key benchmark performance for just 5-10% of the cost"
     ]
   }
 }
