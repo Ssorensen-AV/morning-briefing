@@ -55,7 +55,8 @@
     "https://lexfridman.com/andrew-callaghan-transcript",
     "https://lexfridman.com/edward-gibson-transcript",
     "https://lexfridman.com/neil-adams-transcript",
-    "https://lexfridman.com/sean-carroll-3-transcript"
+    "https://lexfridman.com/sean-carroll-3-transcript",
+    "https://lexfridman.com/paul-rosolie-2-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -111,7 +112,8 @@
     "25461cff3b3df1cafc569f8ff22bf79b",
     "027c18474b83745d260d76641d39f841",
     "3d6f7518de2acdd8bc11266682f8b0ce",
-    "00654835b39d313df6aa75d4ccd5047f"
+    "00654835b39d313df6aa75d4ccd5047f",
+    "107c7dae2e16c6e20a020ab191137f30"
   ],
   "history": [
     {
@@ -596,9 +598,18 @@
       },
       "lex": "#428 \u2013 Sean Carroll: General Relativity, Quantum Mechanics, Black Holes & Aliens",
       "acquired": "Nest"
+    },
+    {
+      "date": "2026-12-29",
+      "tldr": "2026-12-29",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a What Anthropic hid inside Claude"
+      },
+      "lex": "#429 \u2013 Paul Rosolie: Jungle, Apex Predators, Aliens, Uncontacted Tribes, and God",
+      "acquired": "SoftBank, Fortress and the Vision Fund"
     }
   ],
-  "tldr_last": "2026-12-28",
+  "tldr_last": "2026-12-29",
   "newsletters": {
     "used": [
       {
