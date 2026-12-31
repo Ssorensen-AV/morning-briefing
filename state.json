@@ -57,7 +57,8 @@
     "https://lexfridman.com/neil-adams-transcript",
     "https://lexfridman.com/sean-carroll-3-transcript",
     "https://lexfridman.com/paul-rosolie-2-transcript",
-    "https://lexfridman.com/charan-ranganath-transcript"
+    "https://lexfridman.com/charan-ranganath-transcript",
+    "https://lexfridman.com/roman-yampolskiy-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -115,7 +116,8 @@
     "3d6f7518de2acdd8bc11266682f8b0ce",
     "00654835b39d313df6aa75d4ccd5047f",
     "107c7dae2e16c6e20a020ab191137f30",
-    "8e11397c526638c079fa96333ec21953"
+    "8e11397c526638c079fa96333ec21953",
+    "3f987c8a5468b2a8806dc70282791593"
   ],
   "history": [
     {
@@ -618,9 +620,18 @@
       },
       "lex": "#430 \u2013 Charan Ranganath: Human Memory, Imagination, Deja Vu, and False Memories",
       "acquired": "The Dropbox IPO"
+    },
+    {
+      "date": "2026-12-31",
+      "tldr": "2026-12-31",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a 100,000 Claude examples for Grok?"
+      },
+      "lex": "#431 \u2013 Roman Yampolskiy: Dangers of Superintelligent AI",
+      "acquired": "Spotify\u2019s Direct Listing"
     }
   ],
-  "tldr_last": "2026-12-30",
+  "tldr_last": "2026-12-31",
   "newsletters": {
     "used": [
       {
