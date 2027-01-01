@@ -58,7 +58,8 @@
     "https://lexfridman.com/sean-carroll-3-transcript",
     "https://lexfridman.com/paul-rosolie-2-transcript",
     "https://lexfridman.com/charan-ranganath-transcript",
-    "https://lexfridman.com/roman-yampolskiy-transcript"
+    "https://lexfridman.com/roman-yampolskiy-transcript",
+    "https://lexfridman.com/bruce-schneier-transcript"
   ],
   "acquired_done": [
     "c42b01bab0f14dfc8ed136c3066bbffc",
@@ -117,7 +118,8 @@
     "00654835b39d313df6aa75d4ccd5047f",
     "107c7dae2e16c6e20a020ab191137f30",
     "8e11397c526638c079fa96333ec21953",
-    "3f987c8a5468b2a8806dc70282791593"
+    "3f987c8a5468b2a8806dc70282791593",
+    "83a574e9c0d1c2d993e472343fcc0cfd"
   ],
   "history": [
     {
@@ -629,9 +631,18 @@
       },
       "lex": "#431 \u2013 Roman Yampolskiy: Dangers of Superintelligent AI",
       "acquired": "Spotify\u2019s Direct Listing"
+    },
+    {
+      "date": "2027-01-01",
+      "tldr": "2027-01-01",
+      "newsletters": {
+        "neuron": "\ud83d\ude3a My AI predictions for 2027"
+      },
+      "lex": "#508 \u2013 AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "acquired": "PowerPoint"
     }
   ],
-  "tldr_last": "2026-12-31",
+  "tldr_last": "2027-01-01",
   "newsletters": {
     "used": [
       {
